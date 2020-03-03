@@ -1,7 +1,8 @@
 # CB_LookUp
 Web app where any domain user can pull OU and Most Recent User of Chrome devices from CB_Activity, without admin access.
 
-![CB_LookUp interface with result](https://imgur.com/a/AICOsjL)
+![CB_LookUp interface with result](https://i.imgur.com/4I3qjIn.png)
+
 
 So, to begin with, you need to grab a copy of CB_Activity and set it up.
 https://github.com/NoSubstitute/CB_Activity
