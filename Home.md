@@ -1,9 +1,6 @@
 # CB_LookUp
 Web app where any domain user can pull OU and Most Recent User of Chrome devices from CB_Activity, without admin access.
 
-![CB_LookUp interface with result](https://i.imgur.com/4I3qjIn.png)
-
-
 So, to begin with, you need to grab a copy of CB_Activity and set it up.
 https://github.com/NoSubstitute/CB_Activity
 
@@ -27,6 +24,8 @@ Choose to run the app as "Me" (meaning your own user, or the user that owns the 
 When you have selected your options, click Publish. You are then given the exec URL of your web app, which you can distribute to users who should have access to the app.
 
 If you ever need to change the code, don't forget to publish a "New" Project version, so your new code is made available to your users. While experimenting, you yourself can always use the linked "latest code", which is a dev version of your code, which doesn't require publishing to run.
+
+![CB_LookUp interface with result](https://i.imgur.com/4I3qjIn.png)
 
 # PRIVACY POLICY
 
