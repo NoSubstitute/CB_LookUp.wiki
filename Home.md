@@ -21,9 +21,9 @@ Then you save all your code and go to Publish, Deploy as web app.
 
 Choose to run the app as "Me" (meaning your own user, or the user that owns the script, and has access to the CB_Activity file). This means that the actual user doesn't have to accept any access to use the web app, as you will do it and act on their behalf. If you want, you can instead choose "User accessing the web app", since we are sharing the CB_Activity sheet Anyone With Link it really doesn't matter. Just make sure to limit the web app to domain users in the setting "Who has access to the app".
 
-When you have selected your options, click Publish. You are then given the exec URL of your web app, which you can distribute to users who should have access to the app.
+When you have selected your options, click _Deploy / New deployment_. You are then given the exec URL of your web app, which you can distribute to users who should have access to the app.
 
-If you ever need to change the code, don't forget to publish a "New" Project version, so your new code is made available to your users. While experimenting, you yourself can always use the linked "latest code", which is a dev version of your code, which doesn't require publishing to run.
+If you ever need to change the code, don't forget to publish a new version under _Deploy / Manage deployments_ (don't use _Deploy/new deployment_), so your new code is made available to your users. While experimenting, you yourself can always use _Deploy / Test deployments_", which is a dev version of your code, which doesn't require publishing to run.
 
 # PRIVACY POLICY
 
