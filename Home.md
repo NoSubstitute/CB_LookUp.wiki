@@ -3,11 +3,9 @@ Web app where any domain user can pull OU and Most Recent User of Chrome devices
 ## Demo site here
 https://tools.no-substitute.com/cb-tools/cb_lookup
 
-So, to begin with, you need to grab a copy of CB_Activity and set it up.
-https://github.com/NoSubstitute/CB_Activity
+So, to begin with, you need to [grab a copy of CB_Activity](https://github.com/NoSubstitute/CB_Activity) and set it up.
 
-# VERY IMPORTANT!
-# CB_Activity sheet needs to be shared Anyone With Link
+## VERY IMPORTANT! CB_Activity sheet needs to be shared Anyone With Link
 
 Then create a new project in https://script.google.com (name it CB_LookUp) and add the all files listed here as files in your project. The .html files are of course created with "File/New/HTML file" in the menu. The .gs files are created with "File/New/Script file".
 
@@ -27,7 +25,7 @@ When you have selected your options, click _Deploy / New deployment_. You are th
 
 If you ever need to change the code, don't forget to publish a new version under _Deploy / Manage deployments_ (don't use _Deploy/new deployment_), so your new code is made available to your users. While experimenting, you yourself can always use _Deploy / Test deployments_", which is a dev version of your code, which doesn't require publishing to run.
 
-# PRIVACY POLICY
+## PRIVACY POLICY
 
 You are in full control of all the data. The script is only accessing data you yourself have access to. No data is sent anywhere, except between you and Google. No matter if you create a copy of my Sheet or my scripts, I will never gain access to any of your data. All data reading and writing is done by you on your own account.
 
