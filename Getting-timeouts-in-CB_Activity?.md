@@ -7,7 +7,7 @@ Here's what I currently use to fill [this **CB_Activity-Link-GAM** Sheets templa
 
 It will upload fresh data to the **DevicesGAM** sheet, and then in the **AdjustData** sheet I manipulate that data to look like I want, and then only include exactly the data I want in the **Devices** sheet, to minimise the amount of data the query needs to search. This extra step also makes this new GAM-feed sheet compatible with the old version of CB_LookUp.
 
-`time gam config csv_output_row_filter "'^status$:regex:active'" redirect csv - multiprocess todrive tdfileid FileIDOfTheCB_ActivityGAMSheet tdtitle "CB_Activity-Link-GAM" tdsheet DevicesGAM tdupdatesheet true redirect stdout ./logfile.log redirect stderr stdout print cros fields ou,serialNumber,lastSync,status,recentusers,activeTimeRanges listlimit 1`
+`time gam config csv_output_row_filter "'^status$:regex:active'" redirect csv - multiprocess todrive tdfileid FileIDOfTheCB_ActivityGAMSheet tdtitle "CB_Activity-Link-GAM" tdsheet DevicesGAM tdupdatesheet true redirect stdout ./logfile.log redirect stderr stdout print cros fields ou,serialNumber,lastSync,status,activeTimeRanges,recentusers listlimit 1`
 
 Then you just schedule that to run as often as you like. No script time limits and rarely any crashes.
 
