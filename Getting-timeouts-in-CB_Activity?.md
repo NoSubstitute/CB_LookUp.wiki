@@ -3,7 +3,7 @@ The script simply can't run through all devices before it crashes. It's simple, 
 
 ## Current version
 
-Here's what I currently use to fill [this **CB_Activity-Link-GAM** Sheets template](https://docs.google.com/spreadsheets/d/1CuSD7SqCKLu4ximb3NGnnvdCsGQtCkjTGK6Nx_ygPVk/copy). this time filtering only _active_ devices, of any kind.
+Here's what I currently use to fill [this **CB_Activity-Link-GAM** Sheets template](https://docs.google.com/spreadsheets/d/1CuSD7SqCKLu4ximb3NGnnvdCsGQtCkjTGK6Nx_ygPVk/copy). This time filtering only _active_ devices, of any kind.
 
 It will upload fresh data to the **DevicesGAM** sheet, and then in the **AdjustData** sheet I manipulate that data to look like I want, and then only include exactly the data I want in the **Devices** sheet, to minimise the amount of data the query needs to search. This extra step also makes this new GAM-feed sheet compatible with the old version of CB_LookUp.
 
