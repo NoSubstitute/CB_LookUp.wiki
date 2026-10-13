@@ -3,7 +3,7 @@ The script simply can't run through all devices before it crashes. It's simple, 
 
 ## Current version
 
-Here's what I currently use to fill [this **CB_Activity-Link-GAM** Sheets template](https://docs.google.com/spreadsheets/d/1CuSD7SqCKLu4ximb3NGnnvdCsGQtCkjTGK6Nx_ygPVk/copy). This time filtering only _active_ devices, of any kind.
+Here's how I currently use [GAM](https://github.com/GAM-team/GAM) to fill [this **CB_Activity-Link-GAM** Sheets template](https://docs.google.com/spreadsheets/d/1CuSD7SqCKLu4ximb3NGnnvdCsGQtCkjTGK6Nx_ygPVk/copy). This time filtering only _active_ devices, of any kind.
 
 It will upload fresh data to the **DevicesGAM** sheet, and then in the **AdjustData** sheet I manipulate that data to look like I want, and then only include exactly the data I want in the **Devices** sheet, to minimise the amount of data the query needs to search. This extra step also makes this new GAM-feed sheet compatible with the old version of CB_LookUp.
 
@@ -13,7 +13,7 @@ Then you just schedule that to run as often as you like. No script time limits 
 
 ## Older description of the process
 ### However, there is a completely separate solution.
-I use this for other purposes. Of course I mean using GAMADV-XTD3. :-)
+I use this for other purposes. Of course I mean using [GAM](https://github.com/GAM-team/GAM). :-)
 
 Here's how you can upload fresh device data into the same sheet again and again.
 
